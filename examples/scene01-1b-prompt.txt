@@ -1,0 +1,73 @@
+FORMAT: 10 seconds, 16:9, one continuous shot, no cut.
+
+FRAME ROLES: @Image1 is the exact first frame. @Image2 is the exact last frame. Generate only the physical process between them.
+
+CAMERA: wide shot. Start behind three boys at child shoulder height. slow tracking forward, then slow crane up toward classroom and clock at slow and smooth speed. End framing: clock large and sharp above whiteboard. Focus starts on three boys and ends on clock showing 7:55. Lens: natural 35mm lens. Depth of field: deep focus.
+
+COUNT LOCK: 5 people in the first frame = 3 main characters + 2 background people. 7 people in the last frame. The count never changes during the clip.
+
+CHARACTERS, RIGHT TO LEFT:
+
+Boy R, rightmost boy: start centre x 64.3%, y 53.9%; apparent size 12.8% wide x 70.9% high; height order third, slightly shorter in frame; age about 10 years old; body slim schoolboy; hair short straight black hair; face hidden, back to camera; head angle 180 degrees; body angle 180 degrees; shoulders facing away from camera; hips facing away from camera; feet forward away from camera; gaze forward toward classroom; arms and hands arms relaxed beside body; posture upright walking posture; clothing navy school jacket and navy trousers; backpack black and grey backpack with white bottle, 10.4% x 28.4% of corridor frame; shoes black school shoes.
+
+Boy M, middle boy: start centre x 50.2%, y 53.0%; apparent size 13.9% wide x 72.6% high; height order second; age about 10 years old; body slim schoolboy; hair short straight black hair; face hidden, back to camera; head angle 180 degrees; body angle 180 degrees; shoulders facing away from camera; hips facing away from camera; feet forward away from camera; gaze forward toward classroom; arms and hands arms relaxed beside body; posture upright walking posture; clothing navy school jacket and navy trousers; backpack dark grey patterned backpack, 10.5% x 33.9% including strap; shoes clean cream giveh on both feet.
+
+Boy L, leftmost boy: start centre x 36.2%, y 52.1%; apparent size 13.2% wide x 72.7% high; height order first, tallest in frame by a small margin; age about 10 years old; body slim schoolboy; hair short straight black hair; face hidden, back to camera; head angle 180 degrees; body angle 180 degrees; shoulders facing away from camera; hips facing away from camera; feet forward away from camera; gaze forward toward classroom; arms and hands arms relaxed beside body; posture upright walking posture; clothing navy school jacket and navy trousers; backpack dark navy backpack with teal-grey zipper lines, 10.4% x 27.1%; shoes black school shoes.
+
+ACTION TIMELINE, ONE MOVEMENT PER SENTENCE:
+
+Boy R, rightmost boy movement: Walk forward, enter classroom, go around the right corner of the right bench. Take exactly 8 steps, starting with the right foot, step length natural child step, about 45 cm, speed slow natural school walking speed. Turns: turn 90 degrees left at right bench corner, then turn to face board. Pauses: no pause before sitting, one short pause after sitting. Remove the backpack with the right hand; strap order: right strap first, then left strap. Backpack movement path: lower backpack from back to right side without swinging. Place it with the right hand at seat beside him. Sitting movement: bend both knees, lower hips onto seat, keep feet flat on floor. Final position: right side of right bench beside Boy M. Final gaze: clock showing 7:55. Final action: look at clock while camera focuses on clock.
+
+Boy M, middle boy movement: Walk forward, enter classroom, go around the left corner of the right bench. Take exactly 8 steps, starting with the left foot, step length natural child step, about 45 cm, speed slow natural school walking speed. Turns: turn 90 degrees right at left bench corner, then turn to face board. Pauses: no pause before sitting, one short pause after sitting. Remove the backpack with the left hand; strap order: right strap first, then left strap. Backpack movement path: lower backpack in front of body and slide it into drawer. Place it with the both hand at inside drawer under desktop. Sitting movement: bend both knees, lower hips onto seat, keep feet flat on floor. Final position: left side of right bench beside Boy R. Final gaze: clock showing 7:55. Final action: look at clock while camera focuses on clock.
+
+Boy L, leftmost boy movement: Walk forward, enter classroom, go around the right corner of neighbouring middle bench. Take exactly 9 steps, starting with the right foot, step length natural child step, about 45 cm, speed slow natural school walking speed. Turns: turn 90 degrees left at right bench corner, then turn to face board. Pauses: no pause before sitting, one short pause after sitting. Remove the backpack with the right hand; strap order: right strap first, then left strap. Backpack movement path: lower backpack beside right leg to floor. Place it with the right hand at floor beside his feet. Sitting movement: bend both knees, lower hips onto seat, keep feet flat on floor. Final position: neighbouring middle bench beside his friend. Final gaze: clock showing 7:55. Final action: look at clock while camera focuses on clock.
+
+ELEMENT SIZE AND POSITION LOCK:
+
+Centre classroom door opening x1: x 462-615, y 320-772, frame size 15.3% x 45.2%, centre 53.9%, 54.6%; estimated real size normal school door, about 90 cm wide x 210 cm high; place end of corridor centre; colour/material open doorway; lock: same size, top and bottom alignment.
+
+Right classroom door opening x1: x 678-780, y 313-773, frame size 10.2% x 46.0%, centre 72.9%, 54.3%; estimated real size normal school door, about 90 cm wide x 210 cm high; place end of corridor right; colour/material open wooden door; lock: equal real size to centre door, no independent resizing.
+
+Corridor windows x1: x 0-330, y 0-596, frame size 33.0% x 59.6%, centre 16.5%, 29.8%; estimated real size large school window wall; place left corridor wall; colour/material white frames and glass; lock: same count, size and position.
+
+Trees outside corridor windows x1: x 0-283, y 12-548, frame size 28.3% x 53.6%, centre 14.2%, 28.0%; estimated real size mature green trees; place outside left windows; colour/material green leaves; lock: same trees, no new tree.
+
+Corridor radiator x1: x 253-338, y 598-786, frame size 8.5% x 18.8%, centre 29.6%, 69.2%; estimated real size about 120 cm wide x 60 cm high; place under left windows; colour/material white metal; lock: same size and place.
+
+Corridor floor x1: x 0-1000, y 742-1000, frame size 100.0% x 25.8%, centre 50.0%, 87.1%; estimated real size school corridor floor; place bottom of corridor; colour/material glossy grey stone; lock: same colour and reflection.
+
+Classroom windows left group x1: x 56-223, y 0-423, frame size 16.7% x 42.3%, centre 13.9%, 21.1%; estimated real size large classroom windows; place left classroom wall; colour/material white frames and glass; lock: same count, size and position.
+
+Classroom windows centre group x1: x 294-426, y 0-398, frame size 13.2% x 39.8%, centre 36.0%, 19.9%; estimated real size large classroom windows; place left classroom wall; colour/material white frames and glass; lock: same count, size and position.
+
+Trees outside classroom windows x2: x 68-412, y 0-290, frame size 34.4% x 29.0%, centre 24.0%, 14.5%; estimated real size green trees; place outside classroom windows; colour/material green leaves; lock: same trees and fence view.
+
+White curtains x2: x 220-486, y 0-417, frame size 26.6% x 41.7%, centre 35.3%, 20.9%; estimated real size full window height curtains; place beside classroom windows; colour/material white sheer fabric; lock: same size and place.
+
+Middle bench x1: x 300-460, y 514-837, frame size 16.0% x 32.3%, centre 38.0%, 67.5%; estimated real size two-person school bench; place classroom centre left; colour/material wood and dark metal; lock: same length, seat height and back height.
+
+Right bench x1: x 519-762, y 581-997, frame size 24.3% x 41.6%, centre 64.0%, 78.9%; estimated real size two-person school bench; place classroom foreground right; colour/material wood and dark metal; lock: same length, seat height and back height.
+
+Clock x1: x 713-753, y 29-125, frame size 4.0% x 9.6%, centre 73.3%, 7.7%; estimated real size round wall clock, about 30 cm diameter; place above whiteboard; colour/material white face, dark rim; lock: round, fixed place, time 7:55.
+
+Whiteboard x1: x 597-888, y 126-401, frame size 29.1% x 27.5%, centre 74.2%, 26.4%; estimated real size about 240 cm wide x 120 cm high; place front classroom wall; colour/material white board; lock: same size and place.
+
+Green board x1: x 617-875, y 386-520, frame size 25.8% x 13.4%, centre 74.6%, 45.3%; estimated real size front lower board; place under whiteboard; colour/material green board; lock: same size and place.
+
+Teacher desk x1: x 696-889, y 447-708, frame size 19.3% x 26.1%, centre 79.2%, 57.8%; estimated real size about 160 cm wide x 75 cm high; place front right classroom; colour/material wood and metal; lock: same size and place.
+
+Green bookcase x1: x 934-1000, y 131-656, frame size 6.6% x 52.5%, centre 96.7%, 39.4%; estimated real size about 90 cm wide x 200 cm high; place right classroom wall; colour/material green wood and books; lock: same size, shelves and books.
+
+Classroom radiator x1: x 104-204, y 458-652, frame size 10.0% x 19.4%, centre 15.4%, 55.5%; estimated real size about 140 cm wide x 60 cm high; place under left windows; colour/material white metal; lock: same size and place.
+
+Ceiling projector x1: x 642-689, y 0-63, frame size 4.7% x 6.3%, centre 66.5%, 3.1%; estimated real size ceiling projector; place classroom ceiling front; colour/material white and grey; lock: same size and place.
+
+Blue trash bin x1: x 900-936, y 551-640, frame size 3.6% x 8.9%, centre 91.8%, 59.5%; estimated real size small classroom bin; place right wall near bookcase; colour/material blue plastic; lock: same size and place.
+
+STYLE AND PHYSICS: photorealistic real school footage. Lighting: bright natural daylight from left windows. Colour: natural colours, no orange tint. Atmosphere: quiet morning classroom. Physics: real gravity, foot contact, bench contact, backpack weight and contact shadows.
+
+AUDIO: Quiet footsteps, bench sounds and classroom ambience only. No generated speech. No music.
+
+FORBIDDEN ACTIONS: extra person, duplicate person, missing person, extra hand, extra arm, extra leg, extra foot, extra finger, missing hand, missing arm, missing leg, missing foot, suddenly appearing object, suddenly disappearing object, morphing, teleporting, passing through furniture, climbing over furniture, floating body, sliding feet, backpack teleporting, door resizing, window resizing, bench resizing, cabinet resizing, board resizing, clock changing shape or time, text, UI, watermark, generated speech, music, extra child, fire extinguisher, boy crossing bench, boy climbing bench, backpack on backrest.
+
+NEGATIVE PROMPT: extra person, duplicate person, missing person, extra hand, extra arm, extra leg, extra foot, extra finger, missing hand, missing arm, missing leg, missing foot, suddenly appearing object, suddenly disappearing object, morphing, teleporting, passing through furniture, climbing over furniture, floating body, sliding feet, backpack teleporting, door resizing, window resizing, bench resizing, cabinet resizing, board resizing, clock changing shape or time, text, UI, watermark, generated speech, music, extra child, fire extinguisher, boy crossing bench, boy climbing bench, backpack on backrest.
